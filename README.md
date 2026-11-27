@@ -1,8 +1,8 @@
 # Graph Workbench
 
 A Rust desktop editor for finite, simple, undirected graphs. Install Rust and
-the GTK 3 development libraries (`gtk3-devel` on Fedora or `libgtk-3-dev` on
-Debian/Ubuntu), then run:
+GTK 4.10 or newer, including its development libraries (`gtk4-devel` on
+Fedora or `libgtk-4-dev` on Debian/Ubuntu), then run:
 
 ```sh
 cargo run --release
